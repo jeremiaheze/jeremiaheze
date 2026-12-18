@@ -13,8 +13,10 @@ seriously.
 A multi-tenant SaaS that brings a business's client conversations from every
 messaging channel into one inbox, with AI-drafted replies and in-chat payments.
 
-- **AI:** Gemini-powered reply drafting and semantic search over conversation
-  history (embeddings), with model ids kept in config so providers can be swapped.
+- **AI:** a tool-calling Claude agent that researches across conversations and
+  cites what it read, semantic search with Gemini embeddings scoped to what each
+  user may see, and multi-model support (Claude, Gemini, Groq, Ollama) with AI
+  budgets, usage metering and consent controls.
 - **Stack:** TypeScript end to end. Fastify + tRPC API, Drizzle on self-hosted
   Postgres, Redis + BullMQ workers, Better Auth, Next.js static front end on
   Cloudflare Pages, files on Cloudflare R2, Stripe Connect for payments.
@@ -36,6 +38,10 @@ the systems a business already runs on, with security designed in.
 - **Every build:** least privilege, explicit scope agreed up front, and an audit
   log of every action the system takes.
 
+### Scheduled AI agents
+An agent that reads email on a schedule and keeps a live delivery board current,
+behind Cloudflare Access with per-person data filtering. Python. _(Private: client data.)_
+
 ## 🛡️ Security work
 
 - **[Cloud Threat Hunter](https://jeremiaheze.github.io/CloudThreatHunter.github.io/)**:
@@ -47,10 +53,10 @@ the systems a business already runs on, with security designed in.
 ## 🧰 Toolbox
 
 **AI:** LLM apps and agents, MCP servers, tool design, embeddings and retrieval
-(Gemini, Groq, Ollama), n8n, Make<br/>
+(Claude, Gemini, Groq, Ollama), n8n, Make<br/>
 **Engineering:** TypeScript, Node.js, React / Next.js, tRPC, Postgres, Redis,
 Python<br/>
-**Infra:** Cloudflare (Pages, R2, Access), Hetzner, Docker, Coolify<br/>
+**Infra:** Cloudflare (Pages, R2, Access), Hetzner, Docker, Coolify, GitHub Actions<br/>
 **Security:** SIEM (ELK), detection engineering, Sysmon, incident response
 
 ## 📄 Certifications
