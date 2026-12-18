@@ -1,9 +1,11 @@
 # Hi, I'm Jeremiah 👋
 
 I build AI products and automations, with a security background behind them.
-I'm the founder of **[Textent](https://textent.app)** and run **Mentel**, an AI
-automation business. Before that I worked in cybersecurity (SOC and blue team),
-which is why the things I ship take tenancy, secrets and access control seriously.
+I'm the founder of **[Textent](https://textent.app)** and run
+**[Mentel](https://mentel.dev)**, a London AI integration studio. I hold an MSc
+in Information Security from Royal Holloway and started out in SOC and blue team
+work, which is why the things I ship take scope, secrets and access control
+seriously.
 
 ## 🚀 What I'm building
 
@@ -21,9 +23,18 @@ messaging channel into one inbox, with AI-drafted replies and in-chat payments.
 
 _The code is private; the product is live at [textent.app](https://textent.app)._
 
-### Mentel
-An AI automation business: I design and build AI agents, LLM workflows and
-internal tools that take repetitive work off small teams' plates.
+### [Mentel](https://mentel.dev)
+AI integration and agent tooling for small businesses: connecting AI models to
+the systems a business already runs on, with security designed in.
+
+- **MCP servers and agent tooling:** permissioned interfaces that let an agent
+  act on real data (CRM, inbox, documents) without being handed every key.
+- **Workflow automation:** repetitive processes handled end to end on n8n, Make
+  or direct APIs.
+- **Internal tools:** dashboards, data pipelines and web apps built to fit how
+  a team actually works.
+- **Every build:** least privilege, explicit scope agreed up front, and an audit
+  log of every action the system takes.
 
 ## 🛡️ Security work
 
@@ -35,8 +46,8 @@ internal tools that take repetitive work off small teams' plates.
 
 ## 🧰 Toolbox
 
-**AI:** LLM apps and agents, prompt and tool design, embeddings and retrieval
-(Gemini, Groq, Ollama)<br/>
+**AI:** LLM apps and agents, MCP servers, tool design, embeddings and retrieval
+(Gemini, Groq, Ollama), n8n, Make<br/>
 **Engineering:** TypeScript, Node.js, React / Next.js, tRPC, Postgres, Redis,
 Python<br/>
 **Infra:** Cloudflare (Pages, R2, Access), Hetzner, Docker, Coolify<br/>
