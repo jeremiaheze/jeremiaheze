@@ -1,39 +1,27 @@
-<h1>Hi, I'm Jeremiah! <br/><a href="https://www.linkedin.com/in/jeremiah-eze-ike/">Cybersecurity Professional</a>, <a href="https://github.com/jeremiaheze">SOC Analyst</a></h1>
+# Jeremiah Eze
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+AI engineer in London. I build AI agents, LLM integrations and workflow automation, with an information security background (MSc Information Security, Royal Holloway).
 
-- [Cloud Threat Hunter: Real-Time Detection of Brute Force and Malware Attacks](https://github.com/jeremiaheze/CloudThreatHunter.github.io.git)
+## What I'm building
 
-<h2>📄 Certifications</h2>
+- **[Textent](https://textent.site)**: a multi-tenant SaaS that brings a business's messaging channels into one inbox. It has a tool-calling Claude agent that researches across conversations and cites what it read, semantic search with Gemini embeddings scoped to what each user may see, and multi-model LLM support (Claude, Gemini, Groq, Ollama) with AI budgets, usage metering and consent controls. TypeScript, Fastify, tRPC, PostgreSQL, Redis, Docker, GitHub Actions. (Private repository.)
+- **[Mentel](https://mentel.dev)**: my London consultancy. MCP servers, agent tooling and secure AI integration that connect models to the systems a business already runs on, built least-privilege by default.
+- **Scheduled AI agents**: an agent that reads email on a schedule and keeps a live delivery board current, behind Cloudflare Access, with per-person data filtering. Python. (Private, client data.)
+
+## Security
+
+- [CloudThreatHunter](https://github.com/jeremiaheze/CloudThreatHunter.github.io): an ELK SIEM in the cloud detecting brute-force logins and Mythic C2 traffic from Sysmon telemetry, with alert ticketing.
+
+## Stack
+
+TypeScript, Python, SQL · Anthropic Claude, OpenAI, Gemini · Node.js, Fastify, tRPC, PostgreSQL, Redis · Docker, GitHub Actions, Cloudflare · n8n, Make
+
+## Certifications
 
 - [Qualys Vulnerability Management](https://acrobat.adobe.com/id/urn:aaid:sc:EU:159fc180-162a-4f92-a328-9e71a92ab36d)
-- CompTia A+
 - Blue Team Level 1
-  
-<h2>📺 Popular YouTube Videos</h2>
+- CompTIA A+
 
-- [How to get into Cybersecurity Starting From Zero]()
+## Contact
 
-
-<h2> 🤳 Connect with me:</h2>
-
-
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[linkedin]: https://www.linkedin.com/in/jeremiah-eze-ike/
- 
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/jeremiah-eze-ike/) · [mentel.dev](https://mentel.dev)
